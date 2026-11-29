@@ -1,4 +1,5 @@
 colorscheme vim
+set background=light
 set expandtab
 set ignorecase
 set number
