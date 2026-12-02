@@ -77,6 +77,8 @@
 
       config = {
         core.quotePath = false;
+        pull.ff = "only";
+        push.default = "nothing";
       };
     };
 
@@ -90,8 +92,6 @@
     };
 
     nix-ld.enable = true;
-
-    tmux = import ./home/.config/tmux/tmux.nix;
   };
 
   services = {

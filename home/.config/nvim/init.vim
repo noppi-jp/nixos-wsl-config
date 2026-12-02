@@ -10,5 +10,5 @@ set smartindent
 set tabstop=4
 set termguicolors
 
-set ambiwidth=double
+"set ambiwidth=double
 set fileencodings=ucs-bom,utf-8,iso-2022-jp,sjis,euc-jp,cp932,utf-16le,default,laten1

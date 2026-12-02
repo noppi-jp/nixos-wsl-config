@@ -10,10 +10,6 @@
     file.".emacs.d/init.el".source = ./home/.emacs.d/init.el;
     file.".slynk.lisp".source = ./home/.slynk.lisp;
     file.".config/common-lisp/source-registry.conf.d/50-luser-lisp.conf".source = ./home/.config/common-lisp/source-registry.conf.d/50-luser-lisp.conf;
-    file.".local/bin/tailsu" = {
-      source = ./home/.local/bin/tailsu;
-      executable = true;
-    };
 
     # link all files in `./scripts` to `~/.config/i3/scripts`
     # home.file.".config/i3/scripts" = {
@@ -45,9 +41,6 @@
     git = {
       enable = true;
       signing.format = null;
-      settings = {
-        push.default = "nothing";
-      };
     };
 
     jujutsu = {
